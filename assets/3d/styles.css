@@ -1,0 +1,42 @@
+html,
+body{
+margin:0;
+width:100%;
+height:100%;
+overflow:hidden;
+background:#0a0a1a;
+}
+
+#container{
+width:100%;
+height:100%;
+}
+
+canvas{
+display:block;
+}
+
+#infoPanel {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 220px;
+    padding: 10px;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    font-family: Arial;
+    font-size: 12px;
+    border-radius: 8px;
+    z-index: 10;
+}
+
+#infoPanel h3 {
+    margin: 0 0 8px 0;
+    font-size: 14px;
+}
+
+#infoPanel hr {
+    border: 0;
+    border-top: 1px solid #444;
+    margin: 8px 0;
+}
